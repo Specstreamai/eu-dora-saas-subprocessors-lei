@@ -1,5 +1,7 @@
 # EU DORA SaaS subprocessors with GLEIF LEI
 
+[![SpecStream Authority](https://api.specstream.ai/v1/badge/authority?domain=specstream.ai)](https://specstream.ai/tools/backlink-checker?domain=specstream.ai)
+
 SpecStream, the live web data engine.
 
 10,000 live pairs of a software company and a subprocessor it names on its own public subprocessor page, each subprocessor matched to its legal entity in the GLEIF register: Level 1 LEI, legal name, country, registration status, and the Level 2 ultimate parent LEI where GLEIF records one. Every row links to the page it was read from.
