@@ -40,6 +40,14 @@ Financial entities under DORA, Regulation (EU) 2022/2554, file a Register of Inf
 * Subprocessor Monitor: a weekly add and drop diff for a vendor, from $299 a month: https://specstream.ai/subprocessor-monitor
 * The full directory: https://specstream.ai/data/subprocessors
 
+## EU compliance: DORA, NIS2 and the EU AI Act
+
+* NIS2 supplier monitoring: [specstream.ai/nis2-vendor-monitoring](https://specstream.ai/nis2-vendor-monitoring)
+* EU AI Act vendor inventory: [specstream.ai/eu-ai-act-vendor-inventory](https://specstream.ai/eu-ai-act-vendor-inventory)
+* DORA Register of Information API, $0.05 a lookup: [specstream.ai/dora-api](https://specstream.ai/dora-api)
+* Sample EU vendor register, 25 rows as CSV: [eu-vendor-register-sample-25.csv](https://specstream.ai/downloads/eu-vendor-register-sample-25.csv)
+* Open datasets with a DOI on Zenodo: [SaaS AI subprocessors and trust center graph 2026](https://zenodo.org/records/24808877), [SaaS tech churn and vendor switching signals 2026](https://zenodo.org/records/24810779)
+
 ## Sources and license
 
 Subprocessor pages published by each company, read by SpecStream; legal entity data from the GLEIF Golden Copy (Level 1 and Level 2), CC0. This sample is released under CC BY 4.0: credit SpecStream (https://specstream.ai).
